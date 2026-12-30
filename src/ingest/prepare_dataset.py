@@ -11,8 +11,6 @@ from typing import Dict, List
 import json
 
 
-
-
 class TextProcessor:
     def __init__(self):
         self.morph = pymorphy3.MorphAnalyzer(lang='uk')
