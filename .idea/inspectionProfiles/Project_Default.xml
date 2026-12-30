@@ -1,0 +1,58 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="alembic" />
+          <option value="altgraph" />
+          <option value="bcrypt" />
+          <option value="blinker" />
+          <option value="certifi" />
+          <option value="charset-normalizer" />
+          <option value="click" />
+          <option value="colorama" />
+          <option value="Cython" />
+          <option value="docx" />
+          <option value="dynaconf" />
+          <option value="et-xmlfile" />
+          <option value="Flask" />
+          <option value="Flask-Bcrypt" />
+          <option value="Flask-DebugToolbar" />
+          <option value="Flask-Login" />
+          <option value="Flask-Migrate" />
+          <option value="Flask-Principal" />
+          <option value="Flask-SQLAlchemy" />
+          <option value="Flask-WTF" />
+          <option value="greenlet" />
+          <option value="itsdangerous" />
+          <option value="Jinja2" />
+          <option value="lxml" />
+          <option value="Mako" />
+          <option value="MarkupSafe" />
+          <option value="numpy" />
+          <option value="openpyxl" />
+          <option value="packaging" />
+          <option value="pandas" />
+          <option value="pefile" />
+          <option value="pillow" />
+          <option value="pyinstaller" />
+          <option value="pyinstaller-hooks-contrib" />
+          <option value="pystray" />
+          <option value="python-dateutil" />
+          <option value="python-docx" />
+          <option value="pytz" />
+          <option value="pywin32-ctypes" />
+          <option value="PyYAML" />
+          <option value="six" />
+          <option value="SQLAlchemy" />
+          <option value="textdistance" />
+          <option value="typing_extensions" />
+          <option value="tzdata" />
+          <option value="Werkzeug" />
+          <option value="WTForms" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
